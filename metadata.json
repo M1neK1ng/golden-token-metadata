@@ -1,0 +1,7 @@
+{
+  "name": "Golden Token",
+  "symbol": "GOLD",
+  "uri": "https://raw.githubusercontent.com/M1neK1ng/golden-token-metadata/main/gold.json",
+  "seller_fee_basis_points": 0,
+  "creators": null
+}
