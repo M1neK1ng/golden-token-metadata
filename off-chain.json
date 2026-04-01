@@ -1,0 +1,18 @@
+{
+  "name": "Golden Token",
+  "symbol": "$GOLD",
+  "description": "Golden Token ($GOLD) is your gateway to elite crypto shine! A rare, blazing Solana token designed to grow, sparkle, and stand out in any wallet. Join the golden revolution, claim your share of the future, and let GOLD turn your portfolio into pure brilliance!",
+  "seller_fee_basis_points": 0,
+  "image": "https://raw.githubusercontent.com/M1neK1ng/golden-token-metadata/main/logo.png",
+  "attributes": [],
+  "external_url": "https://x.com/_GoldenToken_",
+  "properties": {
+    "files": [
+      {
+        "uri": "https://raw.githubusercontent.com/M1neK1ng/golden-token-metadata/main/logo.png",
+        "type": "image/png"
+      }
+    ],
+    "category": "image"
+  }
+}
